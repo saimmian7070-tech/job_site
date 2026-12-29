@@ -23,51 +23,38 @@ const MAX_JOB_AGE_MS           = 180 * 24 * 60 * 60 * 1000; // 6 months
 const MODEL_POOL: { provider: string; model: string; envKey: string }[] = [
   // Gemini account 1
   { provider: "gemini", model: "gemini-2.5-flash", envKey: "GEMINI_API_KEY" },
-  { provider: "gemini", model: "gemini-2.0-flash", envKey: "GEMINI_API_KEY" },
-  { provider: "gemini", model: "gemini-2.0-flash-lite", envKey: "GEMINI_API_KEY" },
+  { provider: "gemini", model: "gemini-3.8-flash", envKey: "GEMINI_API_KEY" },
+  { provider: "gemini", model: "gemini-3.5-flash-lite", envKey: "GEMINI_API_KEY" },
   { provider: "gemini", model: "gemini-3.1-flash-lite", envKey: "GEMINI_API_KEY" },
   { provider: "gemini", model: "gemma-4-26b", envKey: "GEMINI_API_KEY" },
   { provider: "gemini", model: "gemma-4-31b", envKey: "GEMINI_API_KEY" },
   // Gemini account 2
   { provider: "gemini", model: "gemini-2.5-flash", envKey: "GEMINI_API_KEY_2" },
-  { provider: "gemini", model: "gemini-2.0-flash", envKey: "GEMINI_API_KEY_2" },
-  { provider: "gemini", model: "gemini-2.0-flash-lite", envKey: "GEMINI_API_KEY_2" },
+  { provider: "gemini", model: "gemini-3.8-flash", envKey: "GEMINI_API_KEY_2" },
+  { provider: "gemini", model: "gemini-3.5-flash-lite", envKey: "GEMINI_API_KEY_2" },
   { provider: "gemini", model: "gemini-3.1-flash-lite", envKey: "GEMINI_API_KEY_2" },
   { provider: "gemini", model: "gemma-4-26b", envKey: "GEMINI_API_KEY_2" },
   { provider: "gemini", model: "gemma-4-31b", envKey: "GEMINI_API_KEY_2" },
-  // Groq account 1
-  { provider: "groq", model: "llama-3.3-70b-versatile", envKey: "GROQ_API_KEY" },
-  { provider: "groq", model: "llama-3.1-8b-instant", envKey: "GROQ_API_KEY" },
-  // Groq account 2
-  { provider: "groq", model: "llama-3.3-70b-versatile", envKey: "GROQ_API_KEY_2" },
-  { provider: "groq", model: "llama-3.1-8b-instant", envKey: "GROQ_API_KEY_2" },
-  // OpenRouter account 1
-  { provider: "openrouter", model: "meta-llama/llama-3.3-70b-instruct:free", envKey: "OPENROUTER_API_KEY" },
-  // OpenRouter account 2
-  { provider: "openrouter", model: "meta-llama/llama-3.3-70b-instruct:free", envKey: "OPENROUTER_API_KEY_2" },
-  // Cohere account 1
-  { provider: "cohere", model: "command-r-plus-08-2024", envKey: "COHERE_API_KEY" },
-  { provider: "cohere", model: "command-r-08-2024", envKey: "COHERE_API_KEY" },
-  // Cohere account 2
-  { provider: "cohere", model: "command-r-plus-08-2024", envKey: "COHERE_API_KEY_2" },
-  { provider: "cohere", model: "command-r-08-2024", envKey: "COHERE_API_KEY_2" },
   // Gemini account 3
   { provider: "gemini", model: "gemini-2.5-flash", envKey: "GEMINI_API_KEY_3" },
-  { provider: "gemini", model: "gemini-2.0-flash", envKey: "GEMINI_API_KEY_3" },
+  { provider: "gemini", model: "gemini-3.8-flash", envKey: "GEMINI_API_KEY_3" },
   { provider: "gemini", model: "gemini-3.1-flash-lite", envKey: "GEMINI_API_KEY_3" },
   { provider: "gemini", model: "gemma-4-26b", envKey: "GEMINI_API_KEY_3" },
   // Gemini account 4
   { provider: "gemini", model: "gemini-2.5-flash", envKey: "GEMINI_API_KEY_4" },
-  { provider: "gemini", model: "gemini-2.0-flash", envKey: "GEMINI_API_KEY_4" },
+  { provider: "gemini", model: "gemini-3.8-flash", envKey: "GEMINI_API_KEY_4" },
   { provider: "gemini", model: "gemini-3.1-flash-lite", envKey: "GEMINI_API_KEY_4" },
   { provider: "gemini", model: "gemma-4-26b", envKey: "GEMINI_API_KEY_4" },
-  // OpenRouter account 3
-  { provider: "openrouter", model: "meta-llama/llama-3.3-70b-instruct:free", envKey: "OPENROUTER_API_KEY_3" },
-  // Cohere account 3
-  { provider: "cohere", model: "command-r-plus-08-2024", envKey: "COHERE_API_KEY_3" },
-  { provider: "cohere", model: "command-r-08-2024", envKey: "COHERE_API_KEY_3" },
-  // Cerebras account 1
-  { provider: "cerebras", model: "llama-3.3-70b", envKey: "CEREBRAS_API_KEY" },
+  // Groq account 1
+  { provider: "groq", model: "openai/gpt-oss-120b", envKey: "GROQ_API_KEY" },
+  { provider: "groq", model: "openai/gpt-oss-20b", envKey: "GROQ_API_KEY" },
+  // Groq account 2
+  { provider: "groq", model: "openai/gpt-oss-120b", envKey: "GROQ_API_KEY_2" },
+  { provider: "groq", model: "openai/gpt-oss-20b", envKey: "GROQ_API_KEY_2" },
+  // Cohere accounts 1-3
+  { provider: "cohere", model: "command-a-03-2025", envKey: "COHERE_API_KEY" },
+  { provider: "cohere", model: "command-a-03-2025", envKey: "COHERE_API_KEY_2" },
+  { provider: "cohere", model: "command-a-03-2025", envKey: "COHERE_API_KEY_3" },
 ];
 
 // ════════════════════════════════════════════════════════════════════
